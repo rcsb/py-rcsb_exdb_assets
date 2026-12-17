@@ -208,6 +208,7 @@
 #                  Include pdbx_nonpoly_atom_coordination.label_comp_id and add search context
 #                  Add pdbx_chem_comp_atom_coordination.rcsb_coordination_sphere_descriptors with search context
 #                  Add pdbx_nonpoly_atom_coordination.rcsb_coordination_sphere_descriptors with search context
+# 17-Dec-2026   bv Add new search metadata: collection_attribute_suggest_contexts
 #
 ---
 database_catalog_configuration:
@@ -6398,6 +6399,407 @@ document_helper_configuration:
         ATTRIBUTE_NAMES:
           - rcsb_entity_sequence_cluster_list.entry_id
           - rcsb_entity_sequence_cluster_list.entity_id
+
+  # ------ ------ ------ ------ ------ ------ ------ ------ ------ ------ ------ ------ ------ ------
+  # BEGINNING OF DOCUMENT SUGGEST CONTEXTS --
+  #
+  # Generated 2026-12-17 from collection_attribute_search_contexts in this yml file. 
+  # (exact-match -> completion; full-text and suggest -> n-grams).
+  #
+  collection_attribute_suggest_contexts:
+    # one of: "completion", "n-grams"
+    pdbx_core_entry: &cass_pdbx_core_entry
+      - SUGGEST_TYPE: completion
+        ATTRIBUTE_NAMES:
+          - audit_author.identifier_ORCID
+          - audit_author.name
+          - citation.id
+          - citation.journal_abbrev
+          - citation.journal_id_ASTM
+          - citation.journal_id_ISSN
+          - citation.pdbx_database_id_DOI
+          - citation.rcsb_authors
+          - citation.rcsb_is_primary
+          - citation.rcsb_journal_abbrev
+          - citation.unpublished_flag
+          - citation_author.identifier_ORCID
+          - database_2.database_code
+          - database_2.pdbx_database_accession
+          - diffrn.pdbx_serial_crystal_experiment
+          - diffrn_detector.type
+          - diffrn_source.pdbx_synchrotron_beamline
+          - diffrn_source.pdbx_synchrotron_site
+          - diffrn_source.source
+          - em_2d_crystal_entity.space_group_name_H_M
+          - em_3d_crystal_entity.space_group_name
+          - em_3d_fitting.ref_protocol
+          - em_3d_fitting.ref_space
+          - em_3d_reconstruction.refinement_type
+          - em_3d_reconstruction.symmetry_type
+          - em_entity_assembly.source
+          - em_experiment.aggregation_state
+          - em_experiment.reconstruction_method
+          - em_image_recording.detector_mode
+          - em_image_recording.film_or_detector_model
+          - em_imaging.alignment_procedure
+          - em_imaging.cryogen
+          - em_imaging.illumination_mode
+          - em_imaging.microscope_model
+          - em_imaging.mode
+          - em_imaging.specimen_holder_model
+          - em_single_particle_entity.point_symmetry
+          - em_software.category
+          - em_specimen.shadowing_applied
+          - em_specimen.staining_applied
+          - em_specimen.vitrification_applied
+          - em_staining.type
+          - em_vitrification.cryogen_name
+          - em_vitrification.instrument
+          - exptl.method
+          - ihm_entry_collection_mapping.collection_id
+          - pdbx_SG_project.full_name_of_center
+          - pdbx_SG_project.initial_of_center
+          - pdbx_SG_project.project_name
+          - pdbx_audit_support.country
+          - pdbx_audit_support.funding_organization
+          - pdbx_audit_support.grant_number
+          - pdbx_database_PDB_obs_spr.replace_pdb_id
+          - pdbx_database_related.content_type
+          - pdbx_database_related.db_id
+          - pdbx_database_related.db_name
+          - pdbx_database_status.pdb_format_compatible
+          - pdbx_deposit_group.group_id
+          - pdbx_deposit_group.group_type
+          - pdbx_initial_refinement_model.accession_code
+          - pdbx_initial_refinement_model.source_name
+          - pdbx_initial_refinement_model.type
+          - pdbx_molecule_features.class
+          - pdbx_molecule_features.prd_id
+          - pdbx_reflns_twin.type
+          - rcsb_accession_info.has_released_experimental_data
+          - rcsb_binding_affinity.comp_id
+          - rcsb_binding_affinity.type
+          - rcsb_comp_model_provenance.entry_id
+          - rcsb_comp_model_provenance.source_db
+          - rcsb_entry_container_identifiers.emdb_ids
+          - rcsb_entry_container_identifiers.entry_id
+          - rcsb_entry_container_identifiers.rcsb_id
+          - rcsb_entry_container_identifiers.related_emdb_ids
+          - rcsb_entry_group_membership.aggregation_method
+          - rcsb_entry_group_membership.group_id
+          - rcsb_entry_info.experimental_method
+          - rcsb_entry_info.ihm_multi_scale_flag
+          - rcsb_entry_info.ihm_multi_state_flag
+          - rcsb_entry_info.ihm_ordered_state_flag
+          - rcsb_entry_info.na_polymer_entity_types
+          - rcsb_entry_info.polymer_composition
+          - rcsb_entry_info.selected_polymer_entity_types
+          - rcsb_entry_info.software_programs_combined
+          - rcsb_entry_info.structure_determination_methodology
+          - rcsb_external_references.type
+          - rcsb_ihm_dataset_list.name
+          - rcsb_ihm_dataset_source_db_reference.accession_code
+          - rcsb_ihm_dataset_source_db_reference.db_name
+          - rcsb_ma_qa_metric_global.ma_qa_metric_global_type
+          - rcsb_primary_citation.id
+          - rcsb_primary_citation.journal_abbrev
+          - rcsb_primary_citation.journal_id_ASTM
+          - rcsb_primary_citation.journal_id_ISSN
+          - rcsb_primary_citation.pdbx_database_id_DOI
+          - rcsb_primary_citation.rcsb_ORCID_identifiers
+          - rcsb_primary_citation.rcsb_authors
+          - rcsb_primary_citation.rcsb_is_primary
+          - rcsb_primary_citation.rcsb_journal_abbrev
+          - rcsb_primary_citation.unpublished_flag
+          - software.language
+          - software.type
+          - struct.pdbx_CASP_flag
+          - symmetry.cell_setting
+          - symmetry.pdbx_full_space_group_name_H-M
+          - symmetry.space_group_name_H-M
+          - symmetry.space_group_name_Hall
+      - SUGGEST_TYPE: n-grams
+        ATTRIBUTE_NAMES:
+          - audit_author.name
+          - citation.rcsb_authors
+          - citation.title
+          - citation_author.name
+          - rcsb_primary_citation.rcsb_authors
+          - rcsb_primary_citation.title
+          - struct.title
+          - struct_keywords.pdbx_keywords
+          - struct_keywords.text
+    pdbx_core_polymer_entity: &cass_pdbx_core_polymer_entity
+      - SUGGEST_TYPE: completion
+        ATTRIBUTE_NAMES:
+          - entity_poly.rcsb_entity_polymer_type
+          - entity_src_gen.gene_src_strain
+          - entity_src_gen.pdbx_gene_src_cell_line
+          - rcsb_entity_host_organism.common_name
+          - rcsb_entity_host_organism.ncbi_common_names
+          - rcsb_entity_host_organism.ncbi_parent_scientific_name
+          - rcsb_entity_host_organism.ncbi_scientific_name
+          - rcsb_entity_host_organism.scientific_name
+          - rcsb_entity_host_organism.taxonomy_lineage_id
+          - rcsb_entity_host_organism.taxonomy_lineage_name
+          - rcsb_entity_source_organism.common_name
+          - rcsb_entity_source_organism.ncbi_common_names
+          - rcsb_entity_source_organism.ncbi_parent_scientific_name
+          - rcsb_entity_source_organism.ncbi_scientific_name
+          - rcsb_entity_source_organism.rcsb_gene_name_provenance_code
+          - rcsb_entity_source_organism.rcsb_gene_name_value
+          - rcsb_entity_source_organism.scientific_name
+          - rcsb_entity_source_organism.source_type
+          - rcsb_entity_source_organism.taxonomy_lineage_id
+          - rcsb_entity_source_organism.taxonomy_lineage_name
+          - rcsb_genomic_lineage.id
+          - rcsb_membrane_lineage.id
+          - rcsb_membrane_lineage.name
+          - rcsb_polymer_entity.pdbx_description
+          - rcsb_polymer_entity.rcsb_ec_lineage_id
+          - rcsb_polymer_entity.rcsb_ec_lineage_name
+          - rcsb_polymer_entity.rcsb_enzyme_class_combined_ec
+          - rcsb_polymer_entity.rcsb_enzyme_class_combined_provenance_source
+          - rcsb_polymer_entity.rcsb_polymer_name_combined_names
+          - rcsb_polymer_entity.type
+          - rcsb_polymer_entity_annotation.annotation_id
+          - rcsb_polymer_entity_annotation.annotation_lineage_id
+          - rcsb_polymer_entity_annotation.annotation_lineage_name
+          - rcsb_polymer_entity_annotation.description
+          - rcsb_polymer_entity_annotation.name
+          - rcsb_polymer_entity_annotation.type
+          - rcsb_polymer_entity_container_identifiers.chem_comp_monomers
+          - rcsb_polymer_entity_container_identifiers.chem_ref_def_id
+          - rcsb_polymer_entity_container_identifiers.entry_id
+          - rcsb_polymer_entity_container_identifiers.prd_id
+          - rcsb_polymer_entity_container_identifiers.rcsb_id
+          - rcsb_polymer_entity_container_identifiers.reference_sequence_identifiers_database_accession
+          - rcsb_polymer_entity_container_identifiers.reference_sequence_identifiers_database_isoform
+          - rcsb_polymer_entity_container_identifiers.reference_sequence_identifiers_database_name
+          - rcsb_polymer_entity_container_identifiers.related_annotation_identifiers_resource_identifier
+          - rcsb_polymer_entity_container_identifiers.related_annotation_identifiers_resource_name
+          - rcsb_polymer_entity_container_identifiers.related_annotation_lineage_id
+          - rcsb_polymer_entity_container_identifiers.related_annotation_lineage_name
+          - rcsb_polymer_entity_container_identifiers.related_annotation_lineage_resource
+          - rcsb_polymer_entity_feature_summary.type
+          - rcsb_polymer_entity_group_membership.aggregation_method
+          - rcsb_polymer_entity_group_membership.group_id
+      - SUGGEST_TYPE: n-grams
+        ATTRIBUTE_NAMES:
+          - rcsb_entity_host_organism.taxonomy_lineage_name
+          - rcsb_entity_source_organism.taxonomy_lineage_name
+          - rcsb_polymer_entity.pdbx_description
+    pdbx_core_nonpolymer_entity: &cass_pdbx_core_nonpolymer_entity
+      - SUGGEST_TYPE: completion
+        ATTRIBUTE_NAMES:
+          - rcsb_nonpolymer_entity_annotation.annotation_id
+          - rcsb_nonpolymer_entity_annotation.annotation_lineage_id
+          - rcsb_nonpolymer_entity_annotation.annotation_lineage_name
+          - rcsb_nonpolymer_entity_annotation.comp_id
+          - rcsb_nonpolymer_entity_annotation.description
+          - rcsb_nonpolymer_entity_annotation.name
+          - rcsb_nonpolymer_entity_annotation.type
+          - rcsb_nonpolymer_entity_container_identifiers.chem_ref_def_id
+          - rcsb_nonpolymer_entity_container_identifiers.nonpolymer_comp_id
+          - rcsb_nonpolymer_entity_container_identifiers.prd_id
+          - rcsb_nonpolymer_entity_container_identifiers.rcsb_id
+          - rcsb_nonpolymer_entity_container_identifiers.reference_chemical_identifiers_database_name
+          - rcsb_nonpolymer_entity_feature.type
+          - rcsb_nonpolymer_entity_feature_summary.type
+    pdbx_core_branched_entity: &cass_pdbx_core_branched_entity
+      - SUGGEST_TYPE: completion
+        ATTRIBUTE_NAMES:
+          - pdbx_entity_branch.type
+          - pdbx_entity_branch_descriptor.descriptor
+          - pdbx_entity_branch_descriptor.type
+          - rcsb_branched_entity.pdbx_description
+          - rcsb_branched_entity_annotation.annotation_id
+          - rcsb_branched_entity_annotation.annotation_lineage_id
+          - rcsb_branched_entity_annotation.annotation_lineage_name
+          - rcsb_branched_entity_annotation.description
+          - rcsb_branched_entity_annotation.name
+          - rcsb_branched_entity_annotation.type
+          - rcsb_branched_entity_container_identifiers.chem_comp_monomers
+          - rcsb_branched_entity_container_identifiers.chem_ref_def_id
+          - rcsb_branched_entity_container_identifiers.entity_id
+          - rcsb_branched_entity_container_identifiers.entry_id
+          - rcsb_branched_entity_container_identifiers.prd_id
+          - rcsb_branched_entity_container_identifiers.rcsb_id
+          - rcsb_branched_entity_container_identifiers.reference_identifiers_resource_accession
+          - rcsb_branched_entity_container_identifiers.reference_identifiers_resource_name
+          - rcsb_branched_entity_feature_summary.type
+    pdbx_core_polymer_entity_instance: &cass_pdbx_core_polymer_entity_instance
+      - SUGGEST_TYPE: completion
+        ATTRIBUTE_NAMES:
+          - pdbx_modification_feature.category
+          - pdbx_modification_feature.rcsb_modified_residue_id
+          - pdbx_modification_feature.type
+          - rcsb_ligand_neighbors.ligand_asym_id
+          - rcsb_ligand_neighbors.ligand_comp_id
+          - rcsb_ligand_neighbors.ligand_entity_id
+          - rcsb_ligand_neighbors.ligand_is_bound
+          - rcsb_polymer_entity_instance_container_identifiers.asym_id
+          - rcsb_polymer_entity_instance_container_identifiers.auth_asym_id
+          - rcsb_polymer_entity_instance_container_identifiers.entity_id
+          - rcsb_polymer_entity_instance_container_identifiers.entry_id
+          - rcsb_polymer_entity_instance_container_identifiers.rcsb_id
+          - rcsb_polymer_instance_annotation.annotation_id
+          - rcsb_polymer_instance_annotation.annotation_lineage_id
+          - rcsb_polymer_instance_annotation.annotation_lineage_name
+          - rcsb_polymer_instance_annotation.description
+          - rcsb_polymer_instance_annotation.name
+          - rcsb_polymer_instance_annotation.type
+          - rcsb_polymer_instance_feature_summary.type
+          - rcsb_polymer_struct_conn.connect_type
+          - rcsb_polymer_struct_conn.role
+          - rcsb_polymer_struct_conn.value_order
+    pdbx_core_nonpolymer_entity_instance: &cass_pdbx_core_nonpolymer_entity_instance
+      - SUGGEST_TYPE: completion
+        ATTRIBUTE_NAMES:
+          - pdbx_nonpoly_atom_coordination.assessment
+          - pdbx_nonpoly_atom_coordination.geometry_generic
+          - pdbx_nonpoly_atom_coordination.label_comp_id
+          - pdbx_nonpoly_atom_coordination.rcsb_coordination_sphere_descriptors
+          - rcsb_nonpolymer_entity_instance_container_identifiers.asym_id
+          - rcsb_nonpolymer_entity_instance_container_identifiers.auth_asym_id
+          - rcsb_nonpolymer_entity_instance_container_identifiers.comp_id
+          - rcsb_nonpolymer_entity_instance_container_identifiers.entity_id
+          - rcsb_nonpolymer_entity_instance_container_identifiers.entry_id
+          - rcsb_nonpolymer_entity_instance_container_identifiers.rcsb_id
+          - rcsb_nonpolymer_instance_annotation.annotation_id
+          - rcsb_nonpolymer_instance_annotation.annotation_lineage_id
+          - rcsb_nonpolymer_instance_annotation.annotation_lineage_name
+          - rcsb_nonpolymer_instance_annotation.comp_id
+          - rcsb_nonpolymer_instance_annotation.description
+          - rcsb_nonpolymer_instance_annotation.name
+          - rcsb_nonpolymer_instance_annotation.type
+          - rcsb_nonpolymer_instance_validation_score.is_best_instance
+          - rcsb_nonpolymer_instance_validation_score.is_subject_of_investigation
+          - rcsb_target_neighbors.target_asym_id
+          - rcsb_target_neighbors.target_comp_id
+          - rcsb_target_neighbors.target_entity_id
+          - rcsb_target_neighbors.target_is_bound
+    pdbx_core_branched_entity_instance: &cass_pdbx_core_branched_entity_instance
+      - SUGGEST_TYPE: completion
+        ATTRIBUTE_NAMES:
+          - rcsb_branched_entity_instance_container_identifiers.asym_id
+          - rcsb_branched_entity_instance_container_identifiers.auth_asym_id
+          - rcsb_branched_entity_instance_container_identifiers.comp_id
+          - rcsb_branched_entity_instance_container_identifiers.entity_id
+          - rcsb_branched_entity_instance_container_identifiers.entry_id
+          - rcsb_branched_entity_instance_container_identifiers.rcsb_id
+          - rcsb_branched_instance_annotation.annotation_id
+          - rcsb_branched_instance_annotation.annotation_lineage_id
+          - rcsb_branched_instance_annotation.annotation_lineage_name
+          - rcsb_branched_instance_annotation.description
+          - rcsb_branched_instance_annotation.name
+          - rcsb_branched_instance_annotation.type
+          - rcsb_branched_instance_feature_summary.type
+          - rcsb_ligand_neighbors.ligand_asym_id
+          - rcsb_ligand_neighbors.ligand_comp_id
+          - rcsb_ligand_neighbors.ligand_entity_id
+          - rcsb_ligand_neighbors.ligand_is_bound
+    pdbx_core_assembly: &cass_pdbx_core_assembly
+      - SUGGEST_TYPE: completion
+        ATTRIBUTE_NAMES:
+          - pdbx_struct_assembly_auth_evidence.experimental_support
+          - rcsb_assembly_annotation.annotation_id
+          - rcsb_assembly_annotation.name
+          - rcsb_assembly_annotation.type
+          - rcsb_assembly_container_identifiers.assembly_id
+          - rcsb_assembly_container_identifiers.entry_id
+          - rcsb_assembly_container_identifiers.rcsb_id
+          - rcsb_assembly_info.na_polymer_entity_types
+          - rcsb_assembly_info.polymer_composition
+          - rcsb_assembly_info.selected_polymer_entity_types
+          - rcsb_struct_symmetry.kind
+          - rcsb_struct_symmetry.oligomeric_state
+          - rcsb_struct_symmetry.symbol
+          - rcsb_struct_symmetry.type
+          - rcsb_struct_symmetry_lineage.id
+          - rcsb_struct_symmetry_lineage.name
+    pdbx_comp_model_core_entry: *cass_pdbx_core_entry
+    pdbx_comp_model_core_polymer_entity: *cass_pdbx_core_polymer_entity
+    pdbx_comp_model_core_nonpolymer_entity: *cass_pdbx_core_nonpolymer_entity
+    pdbx_comp_model_core_branched_entity: *cass_pdbx_core_branched_entity
+    pdbx_comp_model_core_polymer_entity_instance: *cass_pdbx_core_polymer_entity_instance
+    pdbx_comp_model_core_nonpolymer_entity_instance: *cass_pdbx_core_nonpolymer_entity_instance
+    pdbx_comp_model_core_branched_entity_instance: *cass_pdbx_core_branched_entity_instance
+    pdbx_comp_model_core_assembly: *cass_pdbx_core_assembly
+    core_chem_comp:
+      - SUGGEST_TYPE: completion
+        ATTRIBUTE_NAMES:
+          - chem_comp.name
+          - chem_comp.pdbx_comp_type
+          - chem_comp.pdbx_pcm
+          - chem_comp.type
+          - chem_comp_bond.pdbx_metal_pi_flag
+          - pdbx_chem_comp_atom_coordination.geometry_generic
+          - pdbx_chem_comp_atom_coordination.rcsb_coordination_sphere_descriptors
+          - pdbx_chem_comp_pcm.category
+          - pdbx_chem_comp_pcm.rcsb_modified_residue_id
+          - pdbx_chem_comp_pcm.type
+          - pdbx_reference_molecule.class
+          - pdbx_reference_molecule.prd_id
+          - pdbx_reference_molecule.type
+          - rcsb_chem_comp_annotation.annotation_id
+          - rcsb_chem_comp_annotation.annotation_lineage_id
+          - rcsb_chem_comp_annotation.annotation_lineage_name
+          - rcsb_chem_comp_annotation.description
+          - rcsb_chem_comp_annotation.name
+          - rcsb_chem_comp_annotation.type
+          - rcsb_chem_comp_container_identifiers.comp_id
+          - rcsb_chem_comp_container_identifiers.drugbank_id
+          - rcsb_chem_comp_container_identifiers.prd_id
+          - rcsb_chem_comp_container_identifiers.rcsb_id
+          - rcsb_chem_comp_descriptor.InChIKey
+          - rcsb_chem_comp_related.resource_accession_code
+          - rcsb_chem_comp_related.resource_name
+          - rcsb_chem_comp_synonyms.provenance_source
+          - rcsb_chem_comp_synonyms.type
+      - SUGGEST_TYPE: n-grams
+        ATTRIBUTE_NAMES:
+          - chem_comp.name
+          - rcsb_chem_comp_synonyms.name
+    core_drugbank:
+      - SUGGEST_TYPE: completion
+        ATTRIBUTE_NAMES:
+          - drugbank_container_identifiers.drugbank_id
+          - drugbank_info.atc_codes
+          - drugbank_info.cas_number
+          - drugbank_info.drug_groups
+          - drugbank_info.drug_products_approved
+          - drugbank_info.drug_products_country
+    repository_holdings_current_entry:
+      - SUGGEST_TYPE: completion
+        ATTRIBUTE_NAMES:
+          - rcsb_repository_holdings_current.repository_content_types
+    repository_holdings_removed_entry:
+      - SUGGEST_TYPE: completion
+        ATTRIBUTE_NAMES:
+          - rcsb_repository_holdings_insilico_models.id_codes_replaced_by
+          - rcsb_repository_holdings_insilico_models.status_code
+          - rcsb_repository_holdings_removed.id_codes_replaced_by
+          - rcsb_repository_holdings_removed.repository_content_types
+          - rcsb_repository_holdings_removed_entry_container_identifiers.entry_id
+          - rcsb_repository_holdings_transferred.remote_accession_code
+          - rcsb_repository_holdings_transferred.remote_repository_name
+          - rcsb_repository_holdings_transferred.repository_content_types
+          - rcsb_repository_holdings_transferred.status_code
+    repository_holdings_unreleased_entry:
+      - SUGGEST_TYPE: completion
+        ATTRIBUTE_NAMES:
+          - rcsb_repository_holdings_unreleased.prerelease_sequence_available_flag
+          - rcsb_repository_holdings_unreleased.status_code
+          - rcsb_repository_holdings_unreleased.title
+          - rcsb_repository_holdings_unreleased_entry_container_identifiers.entry_id
+          - rcsb_repository_holdings_unreleased_entry_container_identifiers.rcsb_id
+    entity_members: []
+    cluster_members:
+      - SUGGEST_TYPE: completion
+        ATTRIBUTE_NAMES:
+          - rcsb_entity_sequence_cluster_list.entity_id
+          - rcsb_entity_sequence_cluster_list.entry_id
 
   # ------ ------ ------ ------ ------ ------ ------ ------ ------ ------ ------ ------ ------ ------
   # BEGINNING OF DOCUMENT SEARCH GROUPS --
